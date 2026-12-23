@@ -1,0 +1,1 @@
+This program writes NOTES.md containing a self-referential description of its own output file.

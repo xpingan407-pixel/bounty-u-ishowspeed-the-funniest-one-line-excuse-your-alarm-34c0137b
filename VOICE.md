@@ -1,0 +1,3 @@
+# The Voice Factor
+
+An alarm clock's own voice makes the joke land because it transforms a generic morning interruption into **personal torture**. Your alarm isn't just any sound—it's the specific tone, cadence, and volume you've chosen to wake to, making the punchline feel like it's attacking you directly. When the joke lands on *your* alarm's voice, it's no longer just humor; it's a relatable truth about why hitting snooze feels like betraying yourself.
